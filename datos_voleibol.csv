@@ -1,0 +1,121 @@
+id_atleta,nombre_completo,telefono_tutor,categoria,edad,sede,equipamiento_adecuado,distancia_km,gasto_mensual_mxn,meses_en_equipo,asistencia_pct
+A001,Jose Manuel Flores Vega,0009668578,U15,13,Cancha comunitaria B,No,9.5,542.0,8,51.7
+A002,Carlos Flores Sanchez,0002890481,U19,17,Cancha comunitaria C,No,7.1,,9,58.0
+A003,Hector Ruiz Ramirez,0008332729,U19,17,Cancha comunitaria A,Sí,1.5,275.0,33,79.2
+A004,Paola Ramirez Hernandez,0005559877,U17,15,Cancha comunitaria A,Sí,4.3,,11,52.1
+A005,Camila Navarro Cortes,0004281861,U15,14,Cancha comunitaria B,No,2.6,230.0,23,90.4
+A006,Jose Manuel Ramirez Flores,0001594898,U17,15,Cancha comunitaria B,No,6.2,511.0,5,65.0
+A007,Camila Torres Hernandez,0002432900,U15,13,Cancha comunitaria B,No,2.7,245.0,9,62.5
+A008,Ana Sofia Cortes Ortega,0008273406,U19,17,Cancha comunitaria A,Sí,2.5,224.0,27,92.0
+A009,Ximena Castillo Ruiz,0005298159,U15,14,Cancha comunitaria B,No,9.5,507.0,1,56.7
+A010,Ximena Ortega Castillo,0000740257,U15,12,Unidad Deportiva,Sí,6.7,660.0,17,91.8
+A011,Daniela Castillo Reyes,0006365106,U19,17,Unidad Deportiva,Sí,1.8,157.0,25,92.0
+A012,Miguel Angel Morales Sanchez,0002138435,U15,12,Cancha comunitaria C,No,5.8,647.0,8,54.6
+A013,Fernanda Torres Morales,0004646569,U19,17,Unidad Deportiva,Sí,2.1,251.0,23,91.5
+A014,Ana Sofia Morales Torres,0003204804,U19,17,Cancha comunitaria B,No,2.1,,19,87.5
+A015,Fernanda Cortes Garcia,0000603480,U17,16,Unidad Deportiva,Sí,0.9,136.0,6,56.0
+A016,Jorge Hernandez Ruiz,0008849699,U17,15,Unidad Deportiva,Sí,2.9,176.0,6,60.9
+A017,Emiliano Sanchez Ruiz,0005179250,U17,15,Cancha comunitaria A,Sí,3.4,559.0,27,91.3
+A018,Ana Sofia Navarro Reyes,0009655039,U19,17,Unidad Deportiva,Sí,1.3,227.0,21,89.4
+A019,Paola Garcia Gomez,0007098547,U17,16,Cancha comunitaria A,Sí,1.2,145.0,6,63.9
+A020,Daniela Ramirez Sanchez,0004700738,U15,13,Cancha comunitaria C,No,2.3,841.0,25,87.0
+A021,Jose Manuel Salgado Ruiz,0004916740,U15,13,Cancha comunitaria B,No,6.6,419.0,8,61.8
+A022,Daniela Torres Reyes,0006305268,U19,17,Cancha comunitaria C,No,14.5,515.0,11,62.5
+A023,Miguel Angel Salgado Hernandez,0005779914,U19,17,Cancha comunitaria A,Sí,1.8,231.0,17,86.2
+A024,Alejandro Sanchez Flores,0005778618,U15,12,Cancha comunitaria C,No,4.0,,16,66.3
+A025,Paola Reyes de la Cruz,0009086479,U15,12,Cancha comunitaria C,No,6.6,,12,68.2
+A026,Daniela Vega Mendoza,0002211931,U15,12,Cancha comunitaria A,Sí,2.2,276.0,32,88.3
+A027,Ana Sofia Torres Navarro,0003985931,U15,13,Cancha comunitaria C,No,1.7,,13,84.1
+A028,Diego Vega Cortes,0002429159,U15,14,Unidad Deportiva,Sí,3.9,629.0,35,92.5
+A029,Daniela Salgado Salgado,0007755849,U19,18,Unidad Deportiva,Sí,3.8,221.0,2,47.6
+A030,Ivan Navarro Torres,0007900241,U15,14,Cancha comunitaria A,Sí,2.0,820.0,34,92.2
+A031,Daniela Hernandez Cortes,0007278663,U17,16,Cancha comunitaria B,No,2.1,229.0,36,
+A032,Regina Ruiz Castillo,0009923637,U17,16,Cancha comunitaria A,Sí,3.3,175.0,7,66.1
+A033,Carlos Garcia Flores,0004229885,U15,12,Unidad Deportiva,Sí,0.7,2600.0,23,93.5
+A034,Luis Angel Mendoza Morales,0009415463,U17,16,Cancha comunitaria A,Sí,5.0,620.0,19,87.6
+A035,Valeria Ruiz Cortes,0007426460,U19,17,Cancha comunitaria C,No,8.6,508.0,8,49.5
+A036,Ana Sofia Mendoza Vega,0006407688,U15,14,Cancha comunitaria A,Sí,4.5,757.0,31,93.0
+A037,Regina Reyes Ruiz,0009968788,U17,15,Cancha comunitaria A,Sí,2.7,198.0,13,97.6
+A038,Daniela de la Cruz Salgado,0002010402,U19,17,Cancha comunitaria A,Sí,7.4,518.0,9,43.6
+A039,Diego Ortega Gomez,0009195203,U17,16,Unidad Deportiva,Sí,3.2,684.0,30,92.3
+A040,Emiliano Vega Ruiz,0001600435,U19,18,Unidad Deportiva,Sí,2.2,277.0,31,84.2
+A041,Alejandro Reyes Hernandez,0006846262,U15,12,Unidad Deportiva,Sí,1.1,155.0,19,84.3
+A042,Ana Sofia Mendoza Morales,0003028499,U19,17,Cancha comunitaria A,Sí,2.5,321.0,43,86.4
+A043,Ivan Flores Flores,0005383113,U17,15,Unidad Deportiva,Sí,2.4,94.0,14,70.1
+A044,Camila Ruiz de la Cruz,0003368473,U17,16,Cancha comunitaria A,Sí,1.7,199.0,3,89.9
+A045,Luis Angel de la Cruz Mendoza,0007841553,U17,15,Cancha comunitaria C,No,3.6,683.0,34,89.6
+A046,Camila Gomez Morales,0007046069,U17,15,Cancha comunitaria B,No,2.6,204.0,8,69.5
+A047,Ximena Ortega de la Cruz,0003307384,U17,16,Cancha comunitaria A,Sí,2.2,214.0,18,82.1
+A048,Ivan Ruiz Ruiz,0003046621,U19,17,Cancha comunitaria B,No,1.7,93.0,4,61.0
+A049,Emiliano Castillo Cortes,0008312849,U19,17,Cancha comunitaria B,No,1.4,139.0,10,
+A050,Jorge Morales Vega,0005381166,U17,15,Cancha comunitaria B,No,8.5,451.0,12,70.1
+A051,Ximena Hernandez Navarro,0003365227,U17,16,Cancha comunitaria C,No,5.8,461.0,9,60.4
+A052,Carlos Garcia Sanchez,0008450377,U15,14,Unidad Deportiva,Sí,2.4,263.0,21,93.1
+A053,Emiliano Reyes Sanchez,0001017915,U17,16,Unidad Deportiva,Sí,1.6,227.0,17,89.7
+A054,Luis Angel Reyes Ruiz,0006079728,U17,16,Cancha comunitaria A,Sí,13.0,391.0,17,
+A055,Valeria Mendoza de la Cruz,0004681041,U19,17,Cancha comunitaria A,Sí,1.3,274.0,29,90.8
+A056,Ivan Reyes Navarro,0003740670,U17,15,Cancha comunitaria C,No,4.1,485.0,36,88.3
+A057,Hector Hernandez de la Cruz,0008633702,U15,12,Cancha comunitaria B,No,2.2,229.0,21,86.6
+A058,Daniela Salgado Mendoza,0008122752,U15,12,Cancha comunitaria C,No,9.2,460.0,4,50.3
+A059,Regina Castillo Salgado,0005181074,U15,13,Cancha comunitaria B,No,1.7,233.0,16,64.1
+A060,Camila Ruiz Ortega,0004969780,U19,18,Cancha comunitaria C,No,15.4,575.0,13,56.9
+A061,Hector Morales Torres,0003611875,U19,18,Unidad Deportiva,Sí,4.1,236.0,4,58.0
+A062,Hector Sanchez Ortega,0002413344,U17,15,Cancha comunitaria B,No,2.6,291.0,12,89.6
+A063,Jose Manuel Navarro Reyes,0004513950,U19,18,Cancha comunitaria B,No,3.2,170.0,18,87.8
+A064,Regina Mendoza Navarro,0000829337,U15,12,Unidad Deportiva,Sí,3.7,613.0,30,94.9
+A065,Luis Angel Flores Mendoza,0009911379,U17,15,Cancha comunitaria A,Sí,2.4,660.0,33,91.6
+A066,Ximena Navarro Salgado,0002140691,U17,15,Unidad Deportiva,Sí,2.7,184.0,22,87.9
+A067,Luis Angel Garcia Garcia,0005594978,U17,15,Cancha comunitaria A,Sí,2.5,275.0,10,93.1
+A068,Ana Sofia Ramirez Salgado,0007287102,U15,13,Cancha comunitaria A,Sí,2.0,197.0,11,67.7
+A069,Ricardo Ruiz Flores,0001333472,U17,15,Cancha comunitaria A,Sí,2.4,233.0,20,92.2
+A070,Ricardo Mendoza Vega,0009928296,U19,18,Cancha comunitaria A,Sí,1.5,2850.0,9,83.7
+A071,Carlos Vega Torres,0007251409,U17,15,Cancha comunitaria B,No,7.5,386.0,11,69.6
+A072,Daniela Reyes Ruiz,0001158649,U15,14,Unidad Deportiva,Sí,4.7,722.0,33,94.8
+A073,Ana Sofia Ruiz Ortega,0008225728,U19,17,Unidad Deportiva,Sí,2.1,230.0,12,
+A074,Daniela Ortega Castillo,0004593971,U17,16,Cancha comunitaria B,No,3.4,237.0,5,57.9
+A075,Ivan Navarro Garcia,0002131599,U15,13,Cancha comunitaria A,Sí,2.3,652.0,28,90.8
+A076,Alejandro Gomez Gomez,0006982754,U19,17,Unidad Deportiva,Sí,4.5,847.0,27,97.8
+A077,Ricardo Hernandez Salgado,0007073359,U17,16,Cancha comunitaria C,No,7.6,561.0,11,57.7
+A078,Maria Fernanda Hernandez Gomez,0009488177,U15,12,Cancha comunitaria C,No,7.7,459.0,11,67.9
+A079,Ximena Cortes Mendoza,0008728769,U15,12,Unidad Deportiva,Sí,27.5,220.0,18,72.3
+A080,Regina Navarro Sanchez,0003107713,U19,17,Cancha comunitaria B,No,13.1,450.0,10,55.2
+A081,Alejandro Reyes Morales,0009389512,U15,12,Unidad Deportiva,Sí,2.3,251.0,2,
+A082,Daniela Sanchez Vega,0001935481,U15,12,Cancha comunitaria C,No,5.1,472.0,14,58.2
+A083,Diego Morales de la Cruz,0004786892,U15,13,Cancha comunitaria A,Sí,4.4,626.0,22,93.3
+A084,Paola Gomez Torres,0000628734,U15,14,Cancha comunitaria A,Sí,3.1,201.0,13,50.9
+A085,Jorge Torres Garcia,0000557107,U19,18,Cancha comunitaria A,Sí,2.8,196.0,8,69.0
+A086,Regina de la Cruz Flores,0006974440,U19,18,Cancha comunitaria C,No,31.0,618.0,15,55.3
+A087,Regina Hernandez Hernandez,0009790954,U15,14,Cancha comunitaria C,No,7.8,480.0,12,55.7
+A088,Emiliano Flores Salgado,0006094160,U15,12,Cancha comunitaria B,No,8.4,370.0,9,
+A089,Emiliano Mendoza Vega,0007532012,U17,15,Cancha comunitaria A,Sí,5.5,831.0,31,93.2
+A090,Ivan Hernandez Garcia,0007487971,U17,15,Cancha comunitaria A,Sí,6.7,484.0,1,51.9
+A091,Emiliano Torres de la Cruz,0001486083,U17,15,Cancha comunitaria C,No,2.5,248.0,6,73.3
+A092,Jorge Castillo Castillo,0004415231,U17,16,Unidad Deportiva,Sí,1.0,296.0,15,85.7
+A093,Regina Salgado Navarro,0004407850,U15,13,Cancha comunitaria C,No,3.7,803.0,21,90.4
+A094,Valeria Ruiz de la Cruz,0008338079,U17,16,Cancha comunitaria C,No,7.1,,19,64.4
+A095,Paola Mendoza Ortega,0008073882,U17,16,Cancha comunitaria C,No,13.7,606.0,10,55.7
+A096,Emiliano Ramirez Morales,0008676253,U15,12,Cancha comunitaria A,Sí,0.7,667.0,21,91.0
+A097,Paola Ruiz Garcia,0003262245,U15,12,Unidad Deportiva,Sí,2.6,170.0,12,84.2
+A098,Fernanda Hernandez Navarro,0003493257,U15,14,Unidad Deportiva,Sí,1.6,239.0,22,89.9
+A099,Alejandro Sanchez Salgado,0008332383,U17,15,Cancha comunitaria A,Sí,4.9,548.0,27,88.0
+A100,Ricardo Salgado Ortega,0001028235,U17,15,Cancha comunitaria A,Sí,2.5,259.0,16,
+A101,Ricardo Vega Garcia,0009428481,U19,18,Cancha comunitaria C,No,11.7,436.0,1,
+A102,Ricardo de la Cruz Mendoza,0006483653,U19,17,Unidad Deportiva,Sí,2.8,195.0,12,84.9
+A103,Carlos Hernandez Sanchez,0005787501,U19,17,Unidad Deportiva,Sí,2.6,284.0,22,91.4
+A104,Regina Morales de la Cruz,0004420165,U15,12,Cancha comunitaria C,No,1.7,200.0,27,87.3
+A105,Carlos Navarro Castillo,0003326822,U19,17,Cancha comunitaria A,Sí,3.2,723.0,27,94.7
+A106,Ricardo Garcia Hernandez,0008612093,U19,18,Cancha comunitaria A,Sí,1.8,826.0,31,90.0
+A107,Diego Reyes Sanchez,0002230649,U19,18,Cancha comunitaria A,Sí,0.9,110.0,14,63.6
+A108,Hector Navarro Ortega,0008111037,U17,16,Cancha comunitaria A,Sí,4.5,741.0,20,96.0
+A109,Hector Navarro Ramirez,0007926568,U19,17,Cancha comunitaria B,No,3.3,217.0,5,
+A110,Hector Torres Mendoza,0000322940,U19,18,Cancha comunitaria B,No,3.8,3200.0,1,63.6
+A111,Ricardo Vega Ruiz,0003426418,U15,12,Unidad Deportiva,Sí,0.5,190.0,11,67.9
+A112,Luis Angel Navarro Garcia,0009289200,U17,16,Unidad Deportiva,Sí,5.0,677.0,15,90.0
+A113,Ana Sofia Torres Ruiz,0009480141,U19,18,Unidad Deportiva,Sí,1.3,177.0,8,87.2
+A114,Ana Sofia Flores Gomez,0007751461,U15,13,Cancha comunitaria B,No,8.8,505.0,2,48.7
+A115,Paola de la Cruz Torres,0004861692,U19,18,Unidad Deportiva,Sí,1.8,186.0,9,46.0
+A116,Ivan Morales Ortega,0003006963,U15,14,Cancha comunitaria B,No,3.4,615.0,19,100.0
+A117,Hector Cortes Garcia,0001908112,U15,13,Unidad Deportiva,Sí,0.8,287.0,15,90.1
+A118,Valeria Sanchez Flores,0008869993,U19,18,Unidad Deportiva,Sí,3.0,247.0,11,64.7
+A119,Camila Mendoza Castillo,0007635198,U17,15,Cancha comunitaria A,Sí,9.7,499.0,17,58.6
+A120,Camila Mendoza Navarro,0003520372,U15,13,Cancha comunitaria B,No,5.0,712.0,46,89.8
