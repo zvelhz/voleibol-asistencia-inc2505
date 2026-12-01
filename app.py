@@ -116,11 +116,6 @@ with tabs[0]:
         "- **Uso acotado:** los resultados sirven para decidir apoyos al grupo, **no** para sancionar ni excluir atletas.\n"
         "- **Resguardo:** el archivo con los datos originales lo conserva solo el responsable del estudio."
     )
-    ej = df.iloc[0]
-    st.code(
-        f"{ej['nombre_completo']}  ->  {sg.enmascarar_nombre(ej['nombre_completo'])}\n"
-        f"{ej['telefono_tutor']}  ->  {sg.enmascarar_telefono(ej['telefono_tutor'])}"
-    )
     st.subheader("¿Por qué este dataset sirve para la pregunta?")
     st.markdown(
         "Contiene el resultado que interesa (**asistencia**) y tres posibles factores que el club sí puede intervenir o "
@@ -129,10 +124,11 @@ with tabs[0]:
         "(distancia–asistencia) y agrupar a los atletas en perfiles que reciban acciones distintas."
     )
     st.subheader("Vista previa (datos personales enmascarados)")
-    vista = df.head(10).copy()
-    vista.insert(0, "Nombre (enmascarado)", vista["nombre_completo"].map(sg.enmascarar_nombre))
-    vista.insert(1, "Teléfono tutor (enmascarado)", vista["telefono_tutor"].map(sg.enmascarar_telefono))
-    st.dataframe(vista.drop(columns=["id_atleta", "nombre_completo", "telefono_tutor"]))
+    vista = df.copy()
+    vista.insert(1, "Nombre (enmascarado)", vista["nombre_completo"].map(sg.enmascarar_nombre))
+    vista.insert(2, "Teléfono tutor (enmascarado)", vista["telefono_tutor"].map(sg.enmascarar_telefono))
+    st.dataframe(vista.drop(columns=["nombre_completo", "telefono_tutor"]))
+    st.caption(f"Se muestran los {len(vista)} atletas. El nombre y el teléfono originales nunca se muestran.")
 
 # ================================================================== U2
 with tabs[1]:
